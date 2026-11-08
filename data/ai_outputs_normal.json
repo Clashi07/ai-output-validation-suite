@@ -1,0 +1,5 @@
+[
+  {"id": "inv-001", "source_text": "Invoice INV-1001 issued to Acme Ltd. Total due 1250.50 USD.", "answer": "Invoice INV-1001 total is 1250.50 USD", "confidence": 0.96, "fields": {"invoice_number": "INV-1001", "total": 1250.5, "currency": "USD"}},
+  {"id": "inv-002", "source_text": "Invoice INV-2040 for Rahim Traders. Amount payable 8,400 BDT.", "answer": "Invoice INV-2040 total is 8400 BDT", "confidence": 0.91, "fields": {"invoice_number": "INV-2040", "total": 8400, "currency": "BDT"}},
+  {"id": "inv-003", "source_text": "Invoice INV-3305 from Nordic AB. Total 99 EUR.", "answer": "Invoice INV-3305 total is 99 EUR", "confidence": 0.88, "fields": {"invoice_number": "INV-3305", "total": 99, "currency": "EUR"}}
+]

@@ -1,0 +1,4 @@
+[
+  {"id": "edge-zero-total", "source_text": "Invoice INV-4000 credit note. Total 0 GBP.", "answer": "Invoice INV-4000 total is 0 GBP", "confidence": 0.0, "fields": {"invoice_number": "INV-4000", "total": 0, "currency": "GBP"}},
+  {"id": "edge-max-confidence", "source_text": "Invoice INV-9999 Total 1 USD.", "answer": "Invoice INV-9999 total is 1 USD", "confidence": 1.0, "fields": {"invoice_number": "INV-9999", "total": 1, "currency": "USD"}}
+]

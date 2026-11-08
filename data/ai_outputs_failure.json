@@ -1,0 +1,8 @@
+[
+  {"case": "missing_required_field", "expected_error": "'confidence' is a required property", "output": {"id": "bad-001", "source_text": "Invoice INV-1001 Total 10 USD.", "answer": "ok", "fields": {"invoice_number": "INV-1001", "total": 10, "currency": "USD"}}},
+  {"case": "confidence_out_of_range", "expected_error": "1.4 is greater than the maximum of 1", "output": {"id": "bad-002", "source_text": "Invoice INV-1001 Total 10 USD.", "answer": "ok", "confidence": 1.4, "fields": {"invoice_number": "INV-1001", "total": 10, "currency": "USD"}}},
+  {"case": "invalid_currency", "expected_error": "is not one of", "output": {"id": "bad-003", "source_text": "Invoice INV-1001 Total 10 JPY.", "answer": "ok", "confidence": 0.9, "fields": {"invoice_number": "INV-1001", "total": 10, "currency": "JPY"}}},
+  {"case": "total_wrong_type", "expected_error": "is not of type 'number'", "output": {"id": "bad-004", "source_text": "Invoice INV-1001 Total 10 USD.", "answer": "ok", "confidence": 0.9, "fields": {"invoice_number": "INV-1001", "total": "ten", "currency": "USD"}}},
+  {"case": "bad_invoice_format", "expected_error": "does not match", "output": {"id": "bad-005", "source_text": "Invoice 77 Total 10 USD.", "answer": "ok", "confidence": 0.9, "fields": {"invoice_number": "77", "total": 10, "currency": "USD"}}},
+  {"case": "extra_unknown_field", "expected_error": "Additional properties are not allowed", "output": {"id": "bad-006", "source_text": "Invoice INV-1001 Total 10 USD.", "answer": "ok", "confidence": 0.9, "debug": true, "fields": {"invoice_number": "INV-1001", "total": 10, "currency": "USD"}}}
+]

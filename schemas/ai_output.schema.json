@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AI extraction output",
+  "type": "object",
+  "required": ["id", "source_text", "answer", "confidence", "fields"],
+  "additionalProperties": false,
+  "properties": {
+    "id": {"type": "string", "pattern": "^[a-z0-9-]+$"},
+    "source_text": {"type": "string", "minLength": 1},
+    "answer": {"type": "string", "minLength": 1},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "fields": {
+      "type": "object",
+      "required": ["invoice_number", "total", "currency"],
+      "properties": {
+        "invoice_number": {"type": "string", "pattern": "^INV-[0-9]{4,}$"},
+        "total": {"type": "number", "minimum": 0},
+        "currency": {"type": "string", "enum": ["USD", "EUR", "GBP", "BDT"]}
+      }
+    }
+  }
+}

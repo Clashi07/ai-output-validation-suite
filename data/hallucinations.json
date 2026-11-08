@@ -1,0 +1,4 @@
+[
+  {"id": "hall-001", "source_text": "Invoice INV-1001 issued to Acme Ltd. Total due 1250.50 USD.", "answer": "Invoice INV-1001 was approved by the CFO and paid on 5 March via wire transfer", "fields": {"invoice_number": "INV-1001", "total": 1250.5, "currency": "USD"}},
+  {"id": "hall-002", "source_text": "Invoice INV-2040 for Rahim Traders. Amount payable 8,400 BDT.", "answer": "Invoice INV-2040 total is 9000 BDT", "fields": {"invoice_number": "INV-2040", "total": 9000, "currency": "BDT"}}
+]
